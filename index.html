@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NexusCRM — Modern sales CRM dashboard for pipeline management, contact tracking, and team performance analytics.">
+  <meta name="theme-color" content="#0f1117">
+  <title>NexusCRM — Sales Dashboard</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%233b82f6'/><text x='50' y='68' font-family='Arial' font-size='50' font-weight='bold' fill='white' text-anchor='middle'>N</text></svg>">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  
+  <!-- Supabase CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+  <!-- ============================================================
+       LOGIN SCREEN
+       ============================================================ -->
+  <div id="login-screen" class="login-screen hidden">
+    <div class="login-card">
+      <div class="login-logo">
+        <div class="login-logo-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <span class="login-logo-name">Nexus<span>CRM</span></span>
+      </div>
+      <h2 class="login-title">Welcome back</h2>
+      <p class="login-subtitle">Sign in to your account to continue</p>
+      <form class="login-form" id="login-form">
+        <div class="form-group">
+          <label class="form-label" for="login-email">Email</label>
+          <input class="form-input" type="email" id="login-email" placeholder="you@company.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="login-password">Password</label>
+          <input class="form-input" type="password" id="login-password" placeholder="••••••••" required>
+        </div>
+        <button type="submit" class="btn btn-primary">Sign In</button>
+      </form>
+      <div class="login-divider">or</div>
+      <button class="login-demo-btn" id="demo-login-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        Enter Demo Mode
+      </button>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MAIN APPLICATION
+       ============================================================ -->
+  <div id="app" class="app-layout">
+
+    <!-- ---- Sidebar ---- -->
+    <aside class="sidebar" id="sidebar">
+      <!-- Rendered by JS -->
+    </aside>
+
+    <!-- ---- Main Content ---- -->
+    <div class="main-content">
+
+      <!-- ---- Top Bar ---- -->
+      <header class="topbar" id="topbar">
+        <!-- Rendered by JS -->
+      </header>
+
+      <!-- ---- Page Container ---- -->
+      <div class="page-container" id="page-container">
+        <!-- Module content rendered here -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ============================================================
+       TOAST NOTIFICATION CONTAINER
+       ============================================================ -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- ============================================================
+       MODAL CONTAINER
+       ============================================================ -->
+  <div class="modal-overlay hidden" id="modal-overlay">
+    <div class="modal" id="modal-content">
+      <!-- Modal content rendered dynamically -->
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MAIN SCRIPT
+       ============================================================ -->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
