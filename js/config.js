@@ -8,8 +8,8 @@ const CONFIG = {
   // 1. Go to https://supabase.com and create a free project
   // 2. Go to Project Settings > API
   // 3. Copy your Project URL and anon/public key below
-  SUPABASE_URL: 'https://buphwsvpzglvvqbpzxyo.supabase.co',
-  SUPABASE_ANON_KEY: '--insert-supabase-key',
+  SUPABASE_URL: '--insert-supbase-url--',
+  SUPABASE_ANON_KEY: '--insert-supabase-key--',
 
   // ---- App Settings ----
   APP_NAME: 'Stupid',
